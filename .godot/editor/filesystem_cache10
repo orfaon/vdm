@@ -1,0 +1,11 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1778068229
+icon.svg::CompressedTexture2D::4632187848494397734::1778045994::1778053388::1::::<><><>0<>0<>c16b1c2539401947bd928e05ab4da601<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+README.md::TextFile::-1::1778054320::0::1::::<><><>0<>0<><>::
+::res://scenes/::1778053670
+Main.tscn::PackedScene::6211484683748125216::1778053670::0::1::::<><><>0<>0<><>::uid://djx0vexthymis::::res://scripts/Main.gd
+::res://scripts/::1778053669
+GameManager.gd::GDScript::7828217762739119229::1778045994::0::1::::<>Node<><>0<>0<><>::
+GameMap.gd::GDScript::5206424865076054285::1778045994::0::1::::<>Node2D<><>0<>0<><>::
+Main.gd::GDScript::7839998005153620898::1778053669::0::1::::<>Node2D<><>0<>0<><>::
+UI.gd::GDScript::564843749022779858::1778045994::0::1::::<>CanvasLayer<><>0<>0<><>::
